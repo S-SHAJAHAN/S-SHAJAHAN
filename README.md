@@ -1,63 +1,55 @@
-<!-- ===================== HEADER ===================== -->
+<!-- AUTO:HEADER:START -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Hi%20I'm%20Shajahan&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Builder%20%7C%20Lifelong%20Learner&descAlignY=58&descSize=20" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Hi%2C%20I%20am%20Shajahan&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="header" />
 </p>
+<!-- AUTO:HEADER:END -->
 
 <p align="center">
   <a href="https://github.com/S-SHAJAHAN">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&multiline=false&width=650&lines=Welcome+to+my+GitHub+Profile+%F0%9F%9A%80;Software+Developer+%F0%9F%92%BB;Building+Real-World+Projects+%E2%9A%A1;Always+Learning+%26+Growing+%F0%9F%8C%B1" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile+%F0%9F%9A%80;Software+Developer+%F0%9F%92%BB;Building+Real-World+Projects+%E2%9A%A1;Always+Learning+%26+Growing+%F0%9F%8C%B1" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=S-SHAJAHAN&label=PROFILE%20VIEWS&color=00f7ff&style=for-the-badge" alt="profile views" />
   <a href="https://github.com/S-SHAJAHAN?tab=followers"><img src="https://img.shields.io/github/followers/S-SHAJAHAN?label=FOLLOWERS&style=for-the-badge&color=00f7ff&labelColor=0d1117&logo=github" alt="followers" /></a>
-  <img src="https://img.shields.io/github/stars/S-SHAJAHAN?affiliations=OWNER&label=STARS&style=for-the-badge&color=00f7ff&labelColor=0d1117&logo=github" alt="stars" />
+  <img src="https://img.shields.io/github/stars/S-SHAJAHAN?affiliations=OWNER&label=STARS&style=for-the-badge&color=ff6e96&labelColor=0d1117&logo=github" alt="stars" />
 </p>
 
 ---
 
-<!-- ===================== ABOUT ===================== -->
 ## 🧑‍💻 About Me
 
 <table>
 <tr>
-<td width="60%">
+<td width="58%" valign="top">
 
-```yaml
-name: Shajahan
-role: Software Developer
-location: India 🇮🇳
-currently_working_on: "[your current project]"
-currently_learning: ["[Python]", "[AI/ML]", "[React]"]
-interests: ["Web Development", "AI", "Open Source"]
-looking_for: "Internships / Full-time roles / Collaborations"
-fun_fact: "[something about you]"
-```
+<!-- AUTO:ABOUT:START -->
+_Filled in automatically from your GitHub profile on the first run._
+<!-- AUTO:ABOUT:END -->
 
 </td>
-<td width="40%" align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=S-SHAJAHAN&layout=donut&langs_count=8&theme=radical&hide_border=true&bg_color=0d1117&title_color=00f7ff" alt="Top languages donut" />
+<td width="42%" align="center" valign="top">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=S-SHAJAHAN&layout=donut&langs_count=8&theme=radical&hide_border=true&bg_color=0d1117&title_color=00f7ff" alt="Top languages" />
 </td>
 </tr>
 </table>
 
 ---
 
-<!-- ===================== TECH STACK ===================== -->
-## 🛠️ Tech Stack
+## 🔢 At a Glance
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts,html,css&theme=dark" alt="languages" /><br/><br/>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,django,flask,tailwind,bootstrap&theme=dark" alt="frameworks" /><br/><br/>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,firebase,git,github,vscode,linux,docker&theme=dark" alt="tools" />
-</p>
+<!-- AUTO:NUMBERS:START -->
+<!-- AUTO:NUMBERS:END -->
 
-> ✏️ Remove any icon you don't use from the lists after `?i=` — names are at https://skillicons.dev
+## 💻 Languages I Code In
+<sub>Measured from the code in my own repositories</sub>
+
+<!-- AUTO:LANGUAGES:START -->
+<!-- AUTO:LANGUAGES:END -->
 
 ---
 
-<!-- ===================== DASHBOARD ===================== -->
 ## 📊 GitHub Analytics Dashboard
 
 <p align="center">
@@ -81,11 +73,10 @@ fun_fact: "[something about you]"
 
 ---
 
-<!-- ===================== ACTIVITY ===================== -->
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=S-SHAJAHAN&bg_color=0d1117&color=00f7ff&line=ff6e96&point=ffffff&area=true&area_color=00f7ff&hide_border=true&custom_title=Shajahan's%20Contribution%20Graph" alt="Activity graph" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=S-SHAJAHAN&bg_color=0d1117&color=00f7ff&line=ff6e96&point=ffffff&area=true&area_color=00f7ff&hide_border=true" alt="Activity graph" />
 </p>
 
 ### 🧊 3D Contribution Calendar
@@ -101,9 +92,13 @@ fun_fact: "[something about you]"
   </picture>
 </p>
 
+### ⚡ Recent Activity
+
+<!-- AUTO:ACTIVITY:START -->
+<!-- AUTO:ACTIVITY:END -->
+
 ---
 
-<!-- ===================== TROPHIES ===================== -->
 ## 🏆 GitHub Trophies
 
 <p align="center">
@@ -112,38 +107,35 @@ fun_fact: "[something about you]"
 
 ---
 
-<!-- ===================== PROJECTS ===================== -->
-## 🚀 Featured Projects
+## 🚀 Top Projects
 
-<p align="center">
-  <a href="https://github.com/S-SHAJAHAN/project-one"><img src="https://github-readme-stats.vercel.app/api/pin/?username=S-SHAJAHAN&repo=project-one&theme=radical&hide_border=true&bg_color=0d1117&title_color=00f7ff" alt="project one" /></a>
-  <a href="https://github.com/S-SHAJAHAN/project-two"><img src="https://github-readme-stats.vercel.app/api/pin/?username=S-SHAJAHAN&repo=project-two&theme=radical&hide_border=true&bg_color=0d1117&title_color=00f7ff" alt="project two" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/S-SHAJAHAN/project-three"><img src="https://github-readme-stats.vercel.app/api/pin/?username=S-SHAJAHAN&repo=project-three&theme=radical&hide_border=true&bg_color=0d1117&title_color=00f7ff" alt="project three" /></a>
-  <a href="https://github.com/S-SHAJAHAN/project-four"><img src="https://github-readme-stats.vercel.app/api/pin/?username=S-SHAJAHAN&repo=project-four&theme=radical&hide_border=true&bg_color=0d1117&title_color=00f7ff" alt="project four" /></a>
-</p>
+<!-- AUTO:PROJECTS:START -->
+<!-- AUTO:PROJECTS:END -->
 
-> ✏️ Replace `project-one` … `project-four` with your real repository names.
+<details>
+<summary><b>📂 All my repositories (click to expand)</b></summary>
+<br>
+
+<!-- AUTO:REPOS:START -->
+<!-- AUTO:REPOS:END -->
+
+</details>
 
 ---
 
-<!-- ===================== CONNECT ===================== -->
 ## 🤝 Connect With Me
 
-<p align="center">
-  <a href="https://linkedin.com/in/your-linkedin-id"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://your-portfolio-link.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=00f7ff" alt="Portfolio" /></a>
-  <a href="https://leetcode.com/your-id"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-  <a href="https://instagram.com/your-id"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-</p>
+<!-- AUTO:CONNECT:START -->
+<!-- AUTO:CONNECT:END -->
 
 ---
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random dev quote" />
 </p>
+
+<!-- AUTO:UPDATED:START -->
+<!-- AUTO:UPDATED:END -->
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="footer" />
