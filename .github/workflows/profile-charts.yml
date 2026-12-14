@@ -1,0 +1,70 @@
+# Put this file in your S-SHAJAHAN repository at:
+#   .github/workflows/profile-charts.yml
+# Every day (and whenever you run it by hand) it:
+#   1. reads your GitHub profile + repositories and rewrites the README sections
+#   2. builds the 3D contribution calendar
+#   3. builds the contribution snake
+
+name: Update profile README
+
+on:
+  schedule:
+    - cron: "30 18 * * *"   # every day at 00:00 India time
+  workflow_dispatch:         # "Run workflow" button in the Actions tab
+  push:
+    branches: [main]
+    paths:
+      - update_readme.py
+      - .github/workflows/profile-charts.yml
+
+permissions:
+  contents: write
+
+jobs:
+  readme-and-3d:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fill README from the GitHub API
+        run: python update_readme.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+
+      - name: Generate 3D contribution calendar
+        uses: yoshi389111/github-profile-3d-contrib@0.9.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md profile-3d-contrib
+          git diff --cached --quiet || git commit -m "🤖 Refresh profile README"
+          git push
+
+  snake:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate contribution snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Push snake to the output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
