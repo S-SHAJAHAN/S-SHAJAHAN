@@ -83,7 +83,9 @@ def badge(label, message, color, logo=None, link=None):
 def section_header(u):
     name = u.get("name") or u["login"]
     desc = u.get("bio") or "Welcome to my GitHub profile"
-    desc = re.sub(r"\s+", " ", desc)[:70]
+    desc = re.sub(r"\s+", " ", desc).strip()
+    if len(desc) > 70:  # cut at a whole word so the banner never shows half a word
+        desc = desc[:70].rsplit(" ", 1)[0].rstrip(" |•,-")
     q = urllib.parse.quote
     return (
         '<p align="center">\n'
@@ -171,14 +173,30 @@ def section_all_repos(own):
     return "\n".join(lines)
 
 
-def section_activity(events):
-    out = []
+def section_activity(events, hidden):
+    # Merge back-to-back pushes to the same repo into one line
+    merged = []
     for e in events:
+        if e["repo"]["name"].split("/")[-1].lower() in hidden:
+            continue
+        if (e["type"] == "PushEvent" and merged and merged[-1]["type"] == "PushEvent"
+                and merged[-1]["repo"]["name"] == e["repo"]["name"]):
+            p = e.get("payload", {})
+            merged[-1]["_n"] += p.get("size") or len(p.get("commits", [])) or 1
+            continue
+        e = dict(e)
+        if e["type"] == "PushEvent":
+            p = e.get("payload", {})
+            e["_n"] = p.get("size") or len(p.get("commits", [])) or 1
+        merged.append(e)
+
+    out = []
+    for e in merged:
         repo = e["repo"]["name"]
         link = f"[{repo}](https://github.com/{repo})"
         p, t = e.get("payload", {}), e["type"]
         if t == "PushEvent":
-            n = p.get("size") or len(p.get("commits", [])) or 1
+            n = e["_n"]
             msg = f"⬆️ Pushed {n} commit{'s' if n != 1 else ''} to {link}"
         elif t == "CreateEvent" and p.get("ref_type") == "repository":
             msg = f"🆕 Created repository {link}"
@@ -263,7 +281,11 @@ def replace(text, key, body):
 def main():
     u = api(f"/users/{USER}")
     repos = api_all(f"/users/{USER}/repos?type=owner&sort=pushed")
-    own = [r for r in repos if not r["fork"] and not r.get("archived") and r["name"].lower() != USER.lower()]
+    # Repos to keep off the profile (test repos etc.), comma-separated in EXCLUDE_REPOS
+    excluded = {n.strip().lower() for n in os.environ.get("EXCLUDE_REPOS", "").split(",") if n.strip()}
+    own = [r for r in repos if not r["fork"] and not r.get("archived")
+           and r["name"].lower() != USER.lower() and r["name"].lower() not in excluded]
+    hidden = excluded | {r["name"].lower() for r in repos if r["fork"] or r.get("archived")}
 
     lang_bytes = Counter()
     for r in own:
@@ -295,7 +317,7 @@ def main():
         "LANGUAGES": section_languages(lang_bytes),
         "PROJECTS": section_projects(own),
         "REPOS": section_all_repos(own),
-        "ACTIVITY": section_activity(events),
+        "ACTIVITY": section_activity(events, hidden),
         "CONNECT": section_connect(u, socials),
         "UPDATED": section_updated(),
     }
