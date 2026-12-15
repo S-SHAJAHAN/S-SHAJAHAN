@@ -1,0 +1,45 @@
+name: Profile cards
+
+on:
+  schedule:
+    - cron: "17 20 * * *" # every day, 01:47 India time
+  workflow_dispatch:
+  push:
+    paths:
+      - "profile/**"
+      - "!profile/cards/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Install
+        # The first run creates package-lock.json if it isn't there yet, and commits it below.
+        run: if [ -f package-lock.json ]; then npm ci; else npm install; fi
+      - name: Fetch
+        run: node profile/fetch.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Render
+        run: node profile/render.mjs
+      - name: Commit if something changed
+        run: |
+          git add README.md profile/cards package-lock.json
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update profile cards"
+          git push
