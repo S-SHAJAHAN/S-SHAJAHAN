@@ -1,0 +1,91 @@
+{
+  "username": "S-SHAJAHAN",
+  "name": "SHAJAHAN",
+  "role": "DevOps Engineer | Cloud & Platform Engineer",
+  "summary": "4+ years of experience building CI/CD pipelines, cloud infrastructure, Kubernetes platforms, and automation solutions.",
+  "location": "Chennai, Tamil Nadu, India",
+
+  "photo": {
+    "file": "",
+    "crop": { "x": 0.5, "y": 0.42, "size": 0.8 },
+    "backgroundTolerance": 46
+  },
+
+  "about": [
+    { "date": "now", "message": "Building and maintaining production-ready DevOps infrastructure, CI/CD pipelines, and Kubernetes platforms." },
+    { "date": "now", "message": "Learning and implementing advanced GitHub Actions, Argo CD, Terraform, Kubernetes administration, and DevSecOps practices." },
+    { "date": "", "message": "Shipped Jenkins CI/CD pipelines, SonarQube quality gates, Trivy security scanning, and automated Kubernetes deployments." },
+    { "date": "2022", "message": "Started my DevOps engineering journey in 2022." }
+  ],
+
+  "stack": [
+    { "name": "AWS", "icon": "amazonwebservices" },
+    { "name": "Google Cloud", "icon": "googlecloud" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Kubernetes", "icon": "kubernetes" },
+    { "name": "Jenkins", "icon": "jenkins" },
+    { "name": "GitHub Actions", "icon": "githubactions" },
+    { "name": "Argo CD", "icon": "argo" },
+    { "name": "Terraform", "icon": "terraform" },
+    { "name": "Helm", "icon": "helm" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "Proxmox VE", "icon": "proxmox" },
+    { "name": "SonarQube", "icon": "sonarqubeserver" },
+    { "name": "Trivy", "icon": "trivy" },
+    { "name": "Grafana", "icon": "grafana" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Ansible", "icon": "ansible" }
+  ],
+
+  "projects": [
+    {
+      "name": "EzBuild Platform",
+      "repo": "S-SHAJAHAN/EzBuild-Kubernetes",
+      "description": "Production-oriented deployment and management of the EzBuild platform across GCP GKE and self-hosted Kubernetes infrastructure.",
+      "language": "YAML",
+      "tags": ["Kubernetes", "GCP", "Argo CD"]
+    },
+    {
+      "name": "Kubernetes Infrastructure",
+      "repo": "",
+      "description": "Kubernetes infrastructure management, cluster administration, deployment automation, and production operations using self-hosted Proxmox infrastructure.",
+      "language": "YAML",
+      "tags": ["Kubernetes", "Proxmox", "Linux"]
+    },
+    {
+      "name": "CI/CD Automation",
+      "repo": "",
+      "description": "Automated CI/CD pipelines using Jenkins and GitHub Actions, Docker image builds, security scanning, and automated Kubernetes deployments.",
+      "language": "Groovy",
+      "tags": ["Jenkins", "GitHub Actions", "DevSecOps"]
+    },
+    {
+      "name": "Cloud Infrastructure Automation",
+      "repo": "",
+      "description": "Cloud infrastructure provisioning and automation using infrastructure-as-code and modern DevOps practices.",
+      "language": "HCL",
+      "tags": ["Terraform", "AWS", "GCP"]
+    }
+  ],
+
+  "links": [
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/S-SHAJAHAN" },
+    { "label": "LinkedIn", "icon": "linkedin", "url": "https://linkedin.com/in/shajahan-s/" },
+    { "label": "Portfolio", "icon": "globe", "url": "https://shajahans.netlify.app/" },
+    { "label": "Email", "icon": "mail", "url": "" },
+    { "label": "Instagram", "icon": "instagram", "url": "" }
+  ],
+
+  "languageColors": { "YAML": "#cb171e", "Groovy": "#4298b8", "HCL": "#844fba" },
+
+  "colors": {
+    "light": {
+      "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
